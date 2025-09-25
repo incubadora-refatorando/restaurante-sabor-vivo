@@ -28,7 +28,7 @@ Mentores (apelidos inspirados no MasterChef):
 
 - 👩‍🍳 Taci (Paola)
 
-- 👨‍🍳 Aurélio (Jacan)
+- 👨‍🍳 Aurélio (Jacquin)
 
 # 🛠️ Tecnologias Sugeridas
 
